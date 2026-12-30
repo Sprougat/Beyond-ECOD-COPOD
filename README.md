@@ -51,7 +51,7 @@ Tabel berikut merangkum hasil pada W4 menggunakan URL asli (R0). ROC-AUC dan PR-
 | ECOD | 0,87677 | 0,30170 | 0,30608 |
 | **COPOD** | **0,91295** | **0,39478** | **0,40021** |
 
-![Kurva precision-recall ECOD dan COPOD pada W4 dengan penanda P90, P95, dan P99](./assets/precision-recall.png)
+![Kurva precision-recall ECOD dan COPOD pada W4 dengan penanda P90, P95, dan P99](./assets/pr_curves.png)
 
 Garis titik-titik horizontal menunjukkan proporsi positif acuan sebesar 8,29%. Pada data dengan sedikit kejadian positif, kurva ini membantu pembaca melihat berapa banyak peringatan yang cocok dengan log FortiWeb saat cakupan deteksi meningkat. Notebook menghitung PR-AUC dengan aturan trapesium dan melaporkan *average precision* secara terpisah.
 
